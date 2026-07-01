@@ -1,0 +1,11 @@
+tensorflow>=2.13
+opencv-python
+pyttsx3
+streamlit
+google-generativeai
+kaggle
+matplotlib
+scikit-learn
+numpy
+pillow
+dotenv
