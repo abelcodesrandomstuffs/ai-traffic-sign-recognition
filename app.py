@@ -55,7 +55,7 @@ st.divider()
 
 # ── Sidebar ──────────────────────────────────────────────
 with st.sidebar:
-    st.image("https://i.imgur.com/your-logo.png", use_column_width=True) if False else None
+    st.image(..., use_container_width=True) if False else None
     st.markdown("## ⚙️ Settings")
     enable_voice = st.toggle("🔊 Voice Guidance", value=True)
     enable_ai = st.toggle("🤖 Gemini AI Explanation", value=True)
@@ -92,7 +92,10 @@ with tab1:
 
         with col1:
             st.markdown("**Original Image**")
-            st.image(pil_image, use_column_width=True)
+            st.image(
+                pil_image,
+                use_container_width=True
+            )
 
         # Run prediction
         with st.spinner("🔍 Analysing sign..."):
@@ -105,7 +108,10 @@ with tab1:
 
         with col2:
             st.markdown("**Detected Sign**")
-            st.image(annotated_pil, use_column_width=True)
+            st.image(
+                annotated_pil,
+                use_container_width=True
+            )
 
         # Result card
         st.markdown(f"""
@@ -265,7 +271,7 @@ with tab3:
                 # Show frame in Streamlit
                 FRAME_WINDOW.image(
                     cv2.cvtColor(annotated, cv2.COLOR_BGR2RGB),
-                    channels="RGB", use_column_width=True
+                    channels="RGB", use_container_width=True
                 )
                 frame_count += 1
 
